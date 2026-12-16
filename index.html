@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Comander AI 3.0 — seu assistente de inteligência artificial.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Comander AI 3.0</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">C</div>
+      <div class="brand-copy"><strong>COMANDER AI</strong><span>VERSÃO 3.0</span></div>
+      <span class="status"><i></i> Assistente</span>
+    </header>
+    <main class="main">
+      <section class="welcome" id="welcome">
+        <div class="orb">✦</div>
+        <p class="eyebrow">SEU ASSISTENTE INTELIGENTE</p>
+        <h1>Olá! Eu sou a<br><span>Comander AI.</span></h1>
+        <p class="sub">O que vamos descobrir hoje?</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Me ajude a estudar para uma prova.">📚 Me ajude a estudar</button>
+          <button class="suggestion" data-prompt="Me explique uma curiosidade interessante.">💡 Uma curiosidade</button>
+          <button class="suggestion" data-prompt="Me ajude a criar uma ideia de projeto.">⚡ Criar um projeto</button>
+        </div>
+      </section>
+      <section id="chat" class="chat" aria-live="polite"></section>
+    </main>
+    <form id="composer" class="composer">
+      <textarea id="message" rows="1" placeholder="Digite sua mensagem..." aria-label="Digite sua mensagem"></textarea>
+      <button id="send" type="submit" aria-label="Enviar mensagem">➤</button>
+    </form>
+    <footer>As respostas da IA podem conter erros. Confira informações importantes.</footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
